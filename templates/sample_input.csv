@@ -1,0 +1,3 @@
+target_user,source_folder_id,destination_folder_id
+user1@example.com,1AbCdEfGhIjKlMnOpQrStUvWxYz,2BcDeFgHiJkLmNoPqRsTuVwXyZa
+user2@example.com,3CdEfGhIjKlMnOpQrStUvWxYzA,4DeFgHiJkLmNoPqRsTuVwXyZaB

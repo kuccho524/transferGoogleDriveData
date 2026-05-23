@@ -1,0 +1,15 @@
+# Google ドライブデータ移行ツール 依存パッケージ
+#
+# 注意: tkinterは Python 標準ライブラリに含まれています。
+# Windows版Pythonには通常含まれていますが、
+# Linuxの場合は別途インストールが必要な場合があります。
+# (例: sudo apt-get install python3-tk)
+
+# オプション: モダンなUIテーマを使用する場合
+# ttkbootstrap>=1.10.1
+
+# 現在は標準ライブラリのみで動作します
+# 追加のパッケージは不要です
+
+# exe化用（開発時のみ必要）
+pyinstaller>=6.0.0

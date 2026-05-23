@@ -1,0 +1,38 @@
+# ビルド成果物
+build/
+dist/
+*.spec.bak
+
+# PyInstaller インストールログ
+6.0.0
+
+# Python キャッシュ
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# 仮想環境
+venv/
+env/
+.venv/
+
+# ログファイル（.gitkeep は除く）
+logs/*.log
+
+# 設定ファイル（ユーザー固有情報を含むため）
+config/settings.json
+
+# Claude Code ローカル設定（個人環境固有の情報を含む）
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db

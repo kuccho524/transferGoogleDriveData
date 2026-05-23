@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "last_updated": "",
+  "settings": {
+    "default_target_user": "",
+    "log_directory": "./logs",
+    "csv_encoding": "utf-8",
+    "gam_timeout": 60,
+    "last_log_dir": ""
+  },
+  "recent_users": []
+}
